@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+Models/
+.cache/
+
+*.bin
+*.safetensors
+
+gradio_cached_examples/
